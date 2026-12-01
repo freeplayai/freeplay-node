@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.7.7] - 2026-12-01
+
+### Changed
+
+- Updated glob to 14.0.6 so ignore patterns respect the brace expansion limit.
+
 ## [0.7.6] - 2026-11-09
 
 ### Changed
