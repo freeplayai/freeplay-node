@@ -1,6 +1,6 @@
 {
   "name": "freeplay",
-  "version": "0.7.6",
+  "version": "0.7.7",
   "description": "Node.js/Typescript SDK for Freeplay AI",
   "type": "module",
   "typesVersions": {
@@ -64,15 +64,15 @@
     "openai": "^4.83.0"
   },
   "overrides": {
-    "@isaacs/nonrecursive-glob-match": "1.0.3",
-    "glob": "14.0.3",
+    "@isaacs/nonrecursive-glob-match": "1.1.0",
+    "glob": "14.0.6",
     "ip-address": "10.7.5",
     "fast-xml-parser": "^5.12.0",
     "gaxios": "^7.1.4",
     "handlebars": "^4.7.10",
     "http-cache-semantics": "^4.3.0",
     "js-yaml": "^4.3.0",
-    "minimatch": "11.0.4",
+    "minimatch": "11.0.9",
     "protobufjs": "^7.6.5",
     "tar": "^7.5.22"
   },
