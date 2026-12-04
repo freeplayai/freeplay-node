@@ -1,6 +1,6 @@
 {
   "name": "freeplay",
-  "version": "0.7.7",
+  "version": "0.7.8",
   "description": "Node.js/Typescript SDK for Freeplay AI",
   "type": "module",
   "typesVersions": {
@@ -36,7 +36,6 @@
     "@eslint/js": "^10.0.1",
     "@google-cloud/vertexai": "^1.10.3",
     "@google/generative-ai": "^0.24.1",
-    "@lavamoat/allow-scripts": "^3.4.3",
     "@types/jest": "^30.0.0",
     "@types/mustache": "^4.2.6",
     "@types/node": "^20.3.2",
@@ -66,19 +65,16 @@
   "overrides": {
     "@isaacs/nonrecursive-glob-match": "1.1.0",
     "glob": "14.0.6",
-    "ip-address": "10.7.5",
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "gaxios": "^7.1.4",
     "handlebars": "^4.7.10",
-    "http-cache-semantics": "^4.3.0",
     "js-yaml": "^4.3.0",
     "minimatch": "11.0.9",
-    "protobufjs": "^7.6.5",
-    "tar": "^7.5.22"
+    "protobufjs": "^7.6.5"
   },
   "scripts": {
-    "safe-install": "npm ci && npm run allow-scripts:run",
-    "allow-scripts:run": "allow-scripts run",
+    "safe-install": "npm ci --ignore-scripts && npm run check:install-scripts",
+    "check:install-scripts": "node scripts/check-install-scripts.mjs",
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
     "lint": "eslint .",
     "lint:fix": "npm run format && eslint . --fix",
@@ -92,14 +88,11 @@
     "repl": "npx tsx scripts/repl-setup.ts",
     "prepublishOnly": "source .env.publish && npm run test && npm run build"
   },
-  "lavamoat": {
-    "allowScripts": {
-      "$root$": false,
-      "jest>@jest/core>jest-haste-map>@parcel/watcher": false,
-      "eslint-import-resolver-typescript>unrs-resolver": false,
-      "tsx>esbuild": false,
-      "@google-cloud/vertexai>@google/genai>protobufjs": false,
-      "eslint-plugin-import-x>unrs-resolver": false
-    }
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": false,
+    "esbuild@0.28.1": false,
+    "fsevents@2.3.3": false,
+    "protobufjs@7.6.5": false,
+    "unrs-resolver@1.12.2": false
   }
 }

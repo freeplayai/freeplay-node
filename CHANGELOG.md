@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.8] - 2026-12-04
+
+### Changed
+
+- Removed `tar` from the SDK's development dependency tree. `npm run safe-install` rejects dependencies with unreviewed install scripts.
+- Updated `fast-xml-parser` to 5.12.1 in the SDK and example lockfiles.
+- Updated `ws` to 8.23.1 in the SDK lockfile and `zod` to 4.6.7 in the example lockfiles.
+
 ## [0.7.7] - 2026-12-01
 
 ### Changed
