@@ -213,6 +213,8 @@ Before upgrading major versions, review the changelog.
 
 ### Building and Testing
 
+CI uses Node 20 with npm 11.19.1. `safe-install` skips lifecycle scripts and fails if a dependency has an unreviewed install script. After review, add the exact package version to `allowScripts` in `package.json` with the value `false` to keep its scripts disabled.
+
 ```bash
 # Install dependencies
 npm run safe-install

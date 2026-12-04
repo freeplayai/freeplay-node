@@ -44,6 +44,9 @@ jobs:
           cache: "npm"
           registry-url: "https://registry.npmjs.org"
 
+      - name: Install npm with install-script review support
+        run: npm install --global --ignore-scripts npm@11.19.1
+
       - name: Install dependencies
         run: npm run safe-install
 
