@@ -70,7 +70,7 @@
     "handlebars": "^4.7.10",
     "js-yaml": "^4.3.0",
     "minimatch": "11.0.9",
-    "protobufjs": "^7.6.5"
+    "protobufjs": "^7.6.6"
   },
   "scripts": {
     "safe-install": "npm ci --ignore-scripts && npm run check:install-scripts",
